@@ -40,13 +40,16 @@ export function Hero() {
 
         <h1 className="mt-7 text-[clamp(44px,7.6vw,96px)] leading-[0.98] font-semibold tracking-[-0.055em] text-balance">
           <Words text="Tu negocio más ordenado." onLoad start={120} step={70} />{" "}
-          <span className="relative isolate inline-block whitespace-nowrap">
+          {/* Mobile: the phrase wraps and each line gets its own highlight. sm+: one line, animated sweep. */}
+          <span className="relative isolate sm:inline-block sm:whitespace-nowrap">
             <span
               aria-hidden="true"
-              className="animate-sweep absolute inset-x-[-0.08em] bottom-[0.06em] -z-10 h-[0.42em] rounded-[0.15em] bg-brand-soft"
+              className="animate-sweep absolute inset-x-[-0.08em] bottom-[0.06em] -z-10 hidden h-[0.42em] rounded-[0.15em] bg-brand-soft sm:block"
               style={d(700)}
             />
-            <Words text="Tus cuentas más claras." onLoad start={330} step={70} className="text-brand" />
+            <span className="box-decoration-clone bg-[linear-gradient(transparent_56%,var(--color-brand-soft)_56%,var(--color-brand-soft)_94%,transparent_94%)] px-[0.08em] sm:bg-none sm:px-0">
+              <Words text="Tus cuentas más claras." onLoad start={330} step={70} className="text-brand" />
+            </span>
           </span>
         </h1>
 
