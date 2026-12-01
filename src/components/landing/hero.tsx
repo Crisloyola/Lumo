@@ -39,14 +39,14 @@ export function Hero() {
         </a>
 
         <h1 className="mt-7 text-[clamp(44px,7.6vw,96px)] leading-[0.98] font-semibold tracking-[-0.055em] text-balance">
-          <Words text="Cuadra tu caja." onLoad start={120} step={70} />{" "}
+          <Words text="Tu negocio más ordenado." onLoad start={120} step={70} />{" "}
           <span className="relative isolate inline-block whitespace-nowrap">
             <span
               aria-hidden="true"
               className="animate-sweep absolute inset-x-[-0.08em] bottom-[0.06em] -z-10 h-[0.42em] rounded-[0.15em] bg-brand-soft"
               style={d(700)}
             />
-            <Words text="Sin calculadora." onLoad start={330} step={70} className="text-brand" />
+            <Words text="Tus cuentas más claras." onLoad start={330} step={70} className="text-brand" />
           </span>
         </h1>
 

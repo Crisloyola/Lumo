@@ -23,7 +23,7 @@ export function LogoMark({
 }
 
 /**
- * App-icon style tile: black square, white L, orange light piece.
+ * App-icon style tile: rounded black tile, white L, orange light piece.
  * Use `inverted` on dark backgrounds (white square, black L).
  */
 export function LogoTile({ className, inverted = false }: { className?: string; inverted?: boolean }) {
