@@ -1,36 +1,4 @@
-// Contenido de la landing. Los productos y montos son de ejemplo.
-
-export const categories = ["Todos", "Bebidas", "Abarrotes", "Limpieza"] as const;
-export type Category = (typeof categories)[number];
-
-export const products: {
-  name: string;
-  category: Exclude<Category, "Todos">;
-  sold: number;
-  price: string;
-  profit: string;
-  stock: number;
-}[] = [
-  { name: "Gaseosa 500 ml", category: "Bebidas", sold: 42, price: "S/ 2.50", profit: "S/ 21.00", stock: 48 },
-  { name: "Arroz 1 kg", category: "Abarrotes", sold: 18, price: "S/ 4.20", profit: "S/ 10.80", stock: 4 },
-  { name: "Agua 625 ml", category: "Bebidas", sold: 35, price: "S/ 1.50", profit: "S/ 17.50", stock: 60 },
-  { name: "Aceite 1 L", category: "Abarrotes", sold: 9, price: "S/ 9.90", profit: "S/ 12.60", stock: 0 },
-  { name: "Detergente 500 g", category: "Limpieza", sold: 6, price: "S/ 5.50", profit: "S/ 7.20", stock: 15 },
-  { name: "Lejía 1 L", category: "Limpieza", sold: 4, price: "S/ 3.20", profit: "S/ 3.20", stock: 7 },
-];
-
-export const reasons = [
-  { n: "01", title: "Registro en segundos", text: "Toca los productos y cobra. Sin formularios largos." },
-  { n: "02", title: "Stock que se cuida solo", text: "Cada venta descuenta inventario y te avisa antes de agotarse." },
-  { n: "03", title: "Fiados sin olvidos", text: "Quién debe y cuánto, con recordatorios amables por WhatsApp." },
-  { n: "04", title: "IA que entiende tus números", text: "Pregunta qué reponer o qué se vende más, y recibe una respuesta clara." },
-];
-
-export const useCases = [
-  { title: "Bodega", rows: [["Registra", "Ventas rápidas"], ["Controla", "Stock y fiados"], ["La IA sugiere", "Qué reponer"]] },
-  { title: "Restaurante", rows: [["Registra", "Pedidos y mesas"], ["Controla", "Insumos del día"], ["La IA sugiere", "Platos estrella"]] },
-  { title: "Tienda de ropa", rows: [["Registra", "Tallas y colores"], ["Controla", "Stock por talla"], ["La IA sugiere", "Qué liquidar"]] },
-];
+// Contenido de la landing: planes y preguntas frecuentes.
 
 export type Plan = {
   name: string;
